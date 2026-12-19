@@ -46,3 +46,16 @@ test('preview preserves files, selects only requested files, and rejects unsafe 
   assert.equal(fs.readFileSync(path.join(root, 'temporary', 'draft.txt'), 'utf8'), 'draft');
   assert.equal(fs.existsSync(store), false);
 });
+
+test('DSH provider exposes the packaged guide and both launchers', async () => {
+  const plugin = await import('../index.js');
+  let provider;
+  plugin.apply({ skills: { registerProvider(make) { provider = make(); } } });
+  const [candidate] = await provider.list();
+  assert.equal(candidate.name, 'dsh-workspace-chat-cleaner');
+  const entry = await provider.get(candidate);
+  assert.match(entry.content, /^# DSH/);
+  for (const file of ['run.ps1', 'run-folder.ps1']) {
+    assert.ok(fs.existsSync(path.join(entry.resourceBase.path, 'bin', file)));
+  }
+});

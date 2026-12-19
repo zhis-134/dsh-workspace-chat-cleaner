@@ -1,12 +1,26 @@
 # DSH 工作区对话与 AI 临时文件清理器
 
-[下载 Windows 安装包](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/latest/download/dsh-workspace-chat-cleaner-v2.0.0.zip) · [使用指南](SKILL.md) · [MIT 许可](LICENSE) · [更新记录](CHANGELOG.md)
+[下载 Windows 安装包](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.0.0/dsh-workspace-chat-cleaner-v2.0.0.zip) · [使用指南](SKILL.md) · [MIT 许可](LICENSE) · [更新记录](CHANGELOG.md)
 
 在 DeepSeek Harness（DSH）里按工作区或单条对话清理本地记录，也能让 AI 列出项目目录中可能用完的临时文件。先看清单，确认后移入备份，需要时可以恢复。
 
 > 非官方社区工具。对话清理仅验证 Windows 上的 DSH Desktop 0.3.0-rc.4（workspace v2 / session log v4）。普通文件夹模式依赖人工复核或 AI 判断，无法自动证明文件来源。
 
-## 快速开始
+## 在 DSH 插件页搜索
+
+支持 Windows 版 DSH Desktop 0.3.0-rc.4。已有手动安装的同名技能时，选一种安装方式即可。
+
+1. 在「插件」的实验性插件中启用「自定义插件索引」（Custom plugin indexes）。
+2. 打开「发现」→「添加索引源」，粘贴下方地址。
+3. 选择这个源，搜索 **工作区清理器** 或 **dsh-workspace-chat-cleaner**。确认来源是本仓库后安装。插件只注册技能，启用时不会执行清理。
+
+```text
+https://raw.githubusercontent.com/zhis-134/dsh-workspace-chat-cleaner/main/dsh-index.json
+```
+
+这是项目自建索引。具体菜单见 [DSH 插件索引文档](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.4/docs/user/guide/plugin-market.zh.md)。若无法访问 GitHub，可用下面的 ZIP 方式安装同一套清理脚本。
+
+## 用 Windows 安装包快速开始
 
 1. 下载上方 ZIP，完整解压，双击 `install-for-dsh.cmd`，然后重启 DSH。升级时旧版保留在 `%USERPROFILE%\.agents\dsh-cleaner-backups`。
 2. 在对话中直接说出需求，下面三种示例任选一种。

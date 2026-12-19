@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH workspace cleaner",
+    "description": "Preview local chat data, attachments or AI temporary files and back up confirmed selections. Windows only. Exit DSH before applying a chat cleanup."
+  }
+}

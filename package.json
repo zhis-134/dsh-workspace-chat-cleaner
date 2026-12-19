@@ -1,13 +1,57 @@
 {
   "name": "dsh-workspace-chat-cleaner",
-  "version": "2.0.0",
-  "private": true,
+  "version": "2.0.1",
   "description": "Windows DSH chat cleanup and AI folder cleanup toolkit",
   "scripts": {
     "test": "node --check bin/dsh-chat-cleaner.cjs && node --check bin/dsh-folder-cleaner.cjs && node --test tests/cli.test.cjs"
   },
   "engines": {
-    "node": ">=22.15.0"
+    "node": ">=22.15.0",
+    "dsh": "0.3.0-rc.4"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "zhis-134",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh-skill",
+    "windows",
+    "chat-cleanup",
+    "backup",
+    "restore"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhis-134/dsh-workspace-chat-cleaner.git"
+  },
+  "homepage": "https://github.com/zhis-134/dsh-workspace-chat-cleaner",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "icon.svg",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "bin",
+    "docs",
+    "SKILL.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "install-for-dsh.cmd",
+    "install-for-dsh.ps1"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
 }
