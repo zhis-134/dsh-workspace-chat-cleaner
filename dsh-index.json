@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "zhis-134 的 DSH 清理工具",
+    "en": "DSH cleanup tools by zhis-134"
+  },
+  "plugins": [
+    {
+      "name": "dsh-workspace-chat-cleaner",
+      "author": "zhis-134",
+      "homepage": "https://github.com/zhis-134/dsh-workspace-chat-cleaner",
+      "repository": {
+        "url": "https://github.com/zhis-134/dsh-workspace-chat-cleaner"
+      },
+      "versions": [
+        {
+          "version": "2.0.1",
+          "publishTimestamp": 1797667634,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zhis-134/dsh-workspace-chat-cleaner",
+            "commit": "43362515948886159d2b0e42b63fa9bd19dcaae6"
+          },
+          "engines": {
+            "dsh": "0.3.0-rc.4"
+          }
+        }
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2Ij4NCiAgPHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjIiIGZpbGw9IiMxNTM5NWEiLz4NCiAgPHBhdGggZD0iTTE3IDI0YTcgNyAwIDAgMSA3LTdoNDhhNyA3IDAgMCAxIDcgN3YzMGE3IDcgMCAwIDEtNyA3SDM5TDIzIDc0VjYxYTcgNyAwIDAgMS02LTdaIiBmaWxsPSIjZjNmOGZmIi8+DQogIDxwYXRoIGQ9Ik0zMCAzMmgyOE0zMCA0NGgxNiIgc3Ryb2tlPSIjMTUzOTVhIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJtNjMgNDMgMTkgN3YxMmMwIDEwLTggMTgtMTkgMjMtMTEtNS0xOS0xMy0xOS0yM1Y1MFoiIGZpbGw9IiMyNGM1YTIiIHN0cm9rZT0iIzE1Mzk1YSIgc3Ryb2tlLXdpZHRoPSI0Ii8+DQogIDxwYXRoIGQ9Im01NCA2MyA2IDYgMTItMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1Mzk1YSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4NCjwvc3ZnPg0K",
+      "title": {
+        "en": "DSH workspace cleaner",
+        "zh": "DSH 工作区清理器"
+      },
+      "description": {
+        "en": "Preview local chat data, attachments or AI temporary files and back up confirmed selections. Windows only. Exit DSH before applying a chat cleanup.",
+        "zh": "清理本地聊天记录、附件缓存或 AI 临时文件。请先让助手列出清单，确认后移入备份。仅支持 Windows，清理对话前需退出 DSH。"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "dsh-skill",
+          "windows",
+          "chat-cleanup",
+          "backup",
+          "restore",
+          "工作区清理器",
+          "清理",
+          "聊天记录",
+          "缓存",
+          "对话清理",
+          "备份"
+        ]
+      }
+    }
+  ]
+}
