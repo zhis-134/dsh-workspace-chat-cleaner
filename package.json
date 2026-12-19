@@ -1,0 +1,13 @@
+{
+  "name": "dsh-workspace-chat-cleaner",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Windows DSH chat cleanup and AI folder cleanup toolkit",
+  "scripts": {
+    "test": "node --check bin/dsh-chat-cleaner.cjs && node --check bin/dsh-folder-cleaner.cjs && node --test tests/cli.test.cjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "license": "MIT"
+}
