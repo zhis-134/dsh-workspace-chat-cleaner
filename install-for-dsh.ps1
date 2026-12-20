@@ -15,7 +15,7 @@ $files = @(
     'install-for-dsh.ps1', 'install-for-dsh.cmd',
     'bin/run.ps1', 'bin/run-folder.ps1', 'bin/dsh-chat-cleaner.cmd', 'bin/ai-folder-cleaner.cmd',
     'bin/dsh-chat-cleaner.cjs', 'bin/dsh-folder-cleaner.cjs',
-    'docs/DATA-MAP.zh-CN.md', 'docs/FOLDER-CLEANUP.zh-CN.md', 'docs/OTHER-MODELS-PROMPT.zh-CN.md'
+    'docs/DSH.zh-CN.md', 'docs/DATA-MAP.zh-CN.md', 'docs/FOLDER-CLEANUP.zh-CN.md', 'docs/OTHER-MODELS-PROMPT.zh-CN.md'
 )
 if ($src.StartsWith($dest + '\', [StringComparison]::OrdinalIgnoreCase)) {
     throw 'Extract the package outside the current installation before upgrading.'

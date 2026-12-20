@@ -1,6 +1,6 @@
 # AI 接手文件夹清场器 —— 设计、判定规则与限制
 
-版本：DSH 清理器套件 v2.0.0（`bin/dsh-folder-cleaner.cjs`）
+版本：DSH 清理器套件 v2.1.0（`bin/dsh-folder-cleaner.cjs`）
 
 ## 它解决什么
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 清理器"
+  short_description: "分别检查本地项目聊天和 AI 临时文件，确认清单后备份清理"
+  default_prompt: "用 $codex-workspace-cleaner 先只读检查 Codex 聊天残留和我指定的临时文件，列清单后等我确认。"

@@ -1,9 +1,12 @@
 {
   "name": "dsh-workspace-chat-cleaner",
-  "version": "2.0.1",
-  "description": "Windows DSH chat cleanup and AI folder cleanup toolkit",
+  "version": "2.1.0",
+  "description": "Windows cleanup kit for DeepSeek Harness (DSH), Codex and selected temporary files. Preview, back up and restore locally.",
   "scripts": {
-    "test": "node --check bin/dsh-chat-cleaner.cjs && node --check bin/dsh-folder-cleaner.cjs && node --test tests/cli.test.cjs"
+    "test": "node --check bin/dsh-chat-cleaner.cjs && node --check bin/dsh-folder-cleaner.cjs && node --test tests/cli.test.cjs",
+    "test:codex": "python -I -B -m unittest discover -s tests -v",
+    "test:folder": "node tests/folder-cleaner.test.cjs",
+    "build:release": "python -I -B scripts/build.py"
   },
   "engines": {
     "node": ">=22.15.0",
@@ -21,7 +24,9 @@
     "windows",
     "chat-cleanup",
     "backup",
-    "restore"
+    "restore",
+    "codex",
+    "ai-cleanup-kit"
   ],
   "repository": {
     "type": "git",
@@ -47,7 +52,12 @@
     "CONTRIBUTING.md",
     "SECURITY.md",
     "install-for-dsh.cmd",
-    "install-for-dsh.ps1"
+    "install-for-dsh.ps1",
+    "codex-workspace-cleaner/SKILL.md",
+    "codex-workspace-cleaner/references/operations.zh-CN.md",
+    "codex-workspace-cleaner/scripts/chat.py",
+    "codex-workspace-cleaner/scripts/folder.py",
+    "codex-workspace-cleaner/scripts/live.py"
   ],
   "dsh": {
     "bundle": {

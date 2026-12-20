@@ -59,3 +59,22 @@ test('DSH provider exposes the packaged guide and both launchers', async () => {
     assert.ok(fs.existsSync(path.join(entry.resourceBase.path, 'bin', file)));
   }
 });
+
+test('DSH keeps a single provider and separates Codex operations', async () => {
+  const plugin = await import('../index.js');
+  const providers = [];
+  plugin.apply({ skills: { registerProvider(make) { providers.push(make()); } } });
+  assert.equal(providers.length, 1);
+  const [provider] = providers;
+  const candidates = await provider.list();
+  assert.equal(candidates.length, 1);
+  const skill = await provider.get(candidates[0]);
+  assert.match(skill.content, /codex-workspace-cleaner\/SKILL\.md/);
+  const manifest = require('../package.json');
+  assert.equal(cli(core, ['--version']).stdout.trim(), manifest.version);
+  for (const file of ['SKILL.md', 'references/operations.zh-CN.md', 'scripts/chat.py', 'scripts/live.py', 'scripts/folder.py']) {
+    const rel = `codex-workspace-cleaner/${file}`;
+    assert.ok(manifest.files.includes(rel));
+    assert.ok(fs.statSync(path.join(skill.resourceBase.path, rel)).isFile());
+  }
+});

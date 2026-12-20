@@ -20,7 +20,7 @@ const path = require('node:path');
 const os = require('node:os');
 const crypto = require('node:crypto');
 
-const KIT_VERSION = '2.0.0';
+const KIT_VERSION = '2.1.0';
 const FOLDER_TOOL_VERSION = '1.0.0';
 const BASELINE_KIND = 'ai-folder-baseline';
 const BACKUP_KIND = 'ai-folder-cleanup-backup';
@@ -1036,7 +1036,7 @@ function purgeBackup(opts) {
 }
 
 function printHelp() {
-  console.log(`AI 接手文件夹清场器 v${FOLDER_TOOL_VERSION}（DSH 清理器套件 v${KIT_VERSION} 的新增部分）
+  console.log(`AI 接手文件夹清场器 v${FOLDER_TOOL_VERSION}（DSH 清理器套件 v${KIT_VERSION}）
 
 简单用法（平时只用这三步，不需要基线，不用填时间；推荐 run-folder.ps1 / ai-folder-cleaner.cmd）：
   run-folder.ps1 peek --root "<文件夹>"

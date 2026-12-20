@@ -9,3 +9,11 @@ Thumbs.db
 coverage/
 tmp/
 backups/
+__pycache__/
+*.py[cod]
+*.bak*
+*.sqlite*
+*.jsonl
+/dist/
+/tests/_run-*/
+/tmp????????/

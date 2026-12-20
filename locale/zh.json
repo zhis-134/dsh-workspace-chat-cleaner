@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "DSH 工作区清理器",
-    "description": "清理本地聊天记录、附件缓存或 AI 临时文件。请先让助手列出清单，确认后移入备份。仅支持 Windows，清理对话前需退出 DSH。"
+    "description": "预览并备份 DSH 聊天或选中的 AI 临时文件。另附独立的 Codex 本机清理脚本（需 Python）。仅限 Windows，清理 DSH 对话前请退出 DSH。"
   }
 }
