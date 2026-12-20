@@ -2,7 +2,9 @@
 
 在 Windows 上按工作区、项目或单条对话清理 **DSH / Codex 本机记录**，也能单独清点指定文件夹里的 AI 临时文件。先预览具体清单，确认后备份，再清理。聊天清理不删除项目文件，不清除云端记录。删除备份需要另外确认。
 
-**[下载双工具便携包 v2.1.0](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/AI-Cleanup-Kit-v2.1.0.zip)** · [全部安装包与校验和](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/tag/v2.1.0) · [更新记录](CHANGELOG.md) · [MIT 许可](LICENSE)
+**下载 Windows 双工具便携包 v2.1.0：** [Gitee 下载](https://gitee.com/zyhg123223/dsh-workspace-chat-cleaner/releases/download/v2.1.0/AI-Cleanup-Kit-v2.1.0.zip) · [GitHub 下载](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/AI-Cleanup-Kit-v2.1.0.zip)
+
+全部安装包与 SHA-256 校验和：[Gitee 发行版](https://gitee.com/zyhg123223/dsh-workspace-chat-cleaner/releases/tag/v2.1.0) · [GitHub Releases](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/tag/v2.1.0) · [更新记录](CHANGELOG.md) · [MIT 许可](LICENSE)
 
 ## 把 ZIP 和一句话交给助手
 
@@ -10,7 +12,7 @@
 
 > 请解压附件，先读根目录 START-HERE.md 并校验。只检查 Codex 项目「示例」的本机聊天，保留工程、原件和成品。先列清单和风险，等我确认后再备份清理，备份另外等我同意才删。
 
-也可以把目标换成「DSH 工作区里的某条聊天」或「指定文件夹里的临时文件」。**便携包不含安装器**，入口是 `START-HERE.md`。`CHECK.ps1` 只核对文件和环境，不会执行清理。请下载上方 ZIP，而非 GitHub 自动生成的 Source code。
+也可以把目标换成「DSH 工作区里的某条聊天」或「指定文件夹里的临时文件」。**便携包不含安装器**，入口是 `START-HERE.md`。`CHECK.ps1` 只核对文件和环境，不会执行清理。请下载上方 ZIP，而非平台自动生成的源码压缩包。
 
 | 目标 | 怎么开始 | 使用边界 |
 | --- | --- | --- |
@@ -32,7 +34,7 @@ https://raw.githubusercontent.com/zhis-134/dsh-workspace-chat-cleaner/main/dsh-i
 
 ## 希望长期使用某一个工具？
 
-- **仅 DSH：** [下载 DSH 手动安装包](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/dsh-workspace-chat-cleaner-v2.1.0.zip)，解压后运行 `install-for-dsh.cmd`，重启 DSH。与自定义索引安装二选一。手动升级时旧版保留在 `%USERPROFILE%\.agents\dsh-cleaner-backups`。
-- **仅 Codex：** [下载 Codex 1.1.0 安装包](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/codex-workspace-cleaner-v1.1.0.zip)，解压后运行 `install-for-codex.cmd`，重启应用。已安装相同版本无需重复安装。
+- **仅 DSH：** 下载 DSH 手动安装包（[Gitee](https://gitee.com/zyhg123223/dsh-workspace-chat-cleaner/releases/download/v2.1.0/dsh-workspace-chat-cleaner-v2.1.0.zip) / [GitHub](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/dsh-workspace-chat-cleaner-v2.1.0.zip)），解压后运行 `install-for-dsh.cmd`，重启 DSH。与自定义索引安装二选一。手动升级时旧版保留在 `%USERPROFILE%\.agents\dsh-cleaner-backups`。
+- **仅 Codex：** 下载 Codex 1.1.0 安装包（[Gitee](https://gitee.com/zyhg123223/dsh-workspace-chat-cleaner/releases/download/v2.1.0/codex-workspace-cleaner-v1.1.0.zip) / [GitHub](https://github.com/zhis-134/dsh-workspace-chat-cleaner/releases/download/v2.1.0/codex-workspace-cleaner-v1.1.0.zip)），解压后运行 `install-for-codex.cmd`，重启应用。已安装相同版本无需重复安装。
 
 工具提供两套独立的备份和恢复流程。一次操作始终使用同一工具，不要混用确认码或备份。开发与打包说明见[贡献指南](CONTRIBUTING.md)。
